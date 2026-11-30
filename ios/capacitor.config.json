@@ -1,0 +1,9 @@
+{
+  "appId": "com.vtweaker.ares",
+  "appName": "ARES",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#101411"
+  }
+}
